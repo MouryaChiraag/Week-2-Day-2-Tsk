@@ -1,0 +1,123 @@
+/* Global + Theme */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f8f5f2;
+  color: #222;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+}
+
+/* Main Container */
+.catalog-container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.sidebar h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  margin-bottom: 24px;
+}
+
+.filter-group h3 {
+  margin-bottom: 10px;
+  color: #d63384;
+}
+
+.filter-group label {
+  display: block;
+  padding: 6px 0;
+}
+
+/* Title Section */
+.title-section {
+  margin-bottom: 20px;
+}
+
+.title-section h1 {
+  font-size: 2.4rem;
+  color: #d63384;
+}
+
+.title-section p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 16px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-card h4 {
+  margin: 12px 0 5px;
+}
+
+/* Featured Magazine Block */
+.featured-block {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.featured-text h2 {
+  color: #d63384;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.featured-image img {
+  width: 100%;
+  border-radius: 12px;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .catalog-container {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-block {
+    grid-template-columns: 1fr;
+  }
+}
